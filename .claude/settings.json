@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:tempmails.cloud)",
+      "Bash(ls -la \"d:\\\\Aciano\\\\Waqar\\\\My-Learning-Projects\\\\TempEmailer\\\\app.png\" 2>&1; echo \"---\"; ls \"d:\\\\Aciano\\\\Waqar\\\\My-Learning-Projects\\\\TempEmailer\\\\\")",
+      "Read(//d/Aciano/Waqar/My-Learning-Projects/**)"
+    ]
+  }
+}

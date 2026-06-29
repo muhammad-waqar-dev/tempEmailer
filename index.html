@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TempMail — Free Temporary Disposable Email Address</title>
+  <meta name="description" content="Get a free, anonymous temporary email address instantly. Receive verification emails and OTPs without signup. Your disposable inbox auto-expires for privacy." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html"><span class="mark">📧</span> TempMail</a>
+      <nav class="nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="#why">Why</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div style="display:flex;gap:10px;align-items:center">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">☀️</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h1>Your Free Temporary Email Address</h1>
+      <p class="lead">Forget about spam, ads, and hackers. Get a disposable inbox in seconds — no registration, 100% anonymous.</p>
+      <div class="badges">
+        <span class="badge">⚡ Instant</span>
+        <span class="badge">🔒 Anonymous</span>
+        <span class="badge">🆓 Free forever</span>
+        <span class="badge">📱 Any device</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- App -->
+  <main class="app">
+    <div class="container">
+      <!-- Generator -->
+      <div class="card generator">
+        <div class="status-line">
+          <span class="dot" id="statusDot"></span>
+          <span id="statusText">Initializing…</span>
+        </div>
+
+                <div class="actions">
+          <button class="btn btn-cta" id="newBtn"><span class="cta-icon">✨</span> Generate New Email</button>
+        </div>
+
+        <div class="address-row">
+                    <button class="btn btn-ghost btn-sm" id="refreshBtn">🔄 Refresh <span class="spin" id="inboxSpin" style="display:none"></span></button>
+
+          <div class="address-box">
+            <span class="email-icon">📧</span>
+            <span id="emailAddress" class="loading">Generating address…</span>
+          </div>
+          <button class="btn btn-primary" id="copyBtn">📋 Copy</button>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown">
+          <div class="top">
+            <span>⏱ Email expires in</span>
+            <span class="time" id="timeLeft">10:00</span>
+          </div>
+          <div class="progress" id="progress"><span id="progressBar"></span></div>
+        </div>
+
+        <!-- OTP banner -->
+        <div class="otp-banner" id="otpBanner">
+          <div>
+            <div class="otp-label">🔑 Detected verification code</div>
+            <div class="otp-code" id="otpCode">------</div>
+          </div>
+          <button class="btn btn-primary btn-sm" id="otpCopyBtn">Copy code</button>
+        </div>
+      </div>
+
+
+
+      <!-- Inbox -->
+      <div class="card inbox">
+        <div class="inbox-head">
+          <h2>📬 Inbox <span class="count" id="inboxCount">0</span></h2>
+        </div>
+        <ul class="msg-list" id="inboxList">
+          <li class="empty-state">
+            <div class="big">📭</div>
+            <div>Your inbox is empty</div>
+            <div class="hint">Waiting for incoming emails…</div>
+          </li>
+        </ul>
+      </div>
+
+            <!-- How it works strip -->
+      <div class="steps">
+        <div class="step"><div class="num">1</div><h3>Copy your email</h3><p>Your unique address is generated automatically above.</p></div>
+        <div class="step"><div class="num">2</div><h3>Sign up anywhere</h3><p>Paste it into any site that asks for an email.</p></div>
+        <div class="step"><div class="num">3</div><h3>OTP appears here</h3><p>Verification codes and emails land in the inbox below instantly.</p></div>
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Why use -->
+  <section class="section" id="why">
+    <div class="container">
+      <h2>Why use a temporary email?</h2>
+      <p class="sub">A disposable inbox keeps your real address private and your main inbox clean.</p>
+      <div class="grid-3">
+        <div class="feature"><div class="ico">🛡️</div><h3>Stop spam</h3><p>Never hand your real email to sketchy sites. Throwaway addresses absorb the junk.</p></div>
+        <div class="feature"><div class="ico">🔑</div><h3>Receive OTPs</h3><p>Get verification codes and activation links instantly to complete sign-ups.</p></div>
+        <div class="feature"><div class="ico">🧪</div><h3>Developer testing</h3><p>Test registration and email flows without polluting personal accounts.</p></div>
+        <div class="feature"><div class="ico">🎁</div><h3>Free trials</h3><p>Sign up for trials and downloads without long-term commitment.</p></div>
+        <div class="feature"><div class="ico">📰</div><h3>Bypass paywalls</h3><p>Read gated content that demands an email just to view it.</p></div>
+        <div class="feature"><div class="ico">🕵️</div><h3>Stay anonymous</h3><p>No name, no phone, no personal data — ever.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works (detailed) -->
+  <section class="section" id="how">
+    <div class="container">
+      <h2>How it works</h2>
+      <p class="sub">From zero to a working inbox in three steps.</p>
+      <div class="grid-3">
+        <div class="feature"><div class="ico">1️⃣</div><h3>Get your address</h3><p>An address is created the moment you open this page.</p></div>
+        <div class="feature"><div class="ico">2️⃣</div><h3>Use it anywhere</h3><p>Copy and paste it wherever an email is required.</p></div>
+        <div class="feature"><div class="ico">3️⃣</div><h3>Read & verify</h3><p>Incoming mail appears in your inbox automatically — open it to grab your code.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison -->
+  <section class="section">
+    <div class="container">
+      <h2>Temp Mail vs Regular Email</h2>
+      <p class="sub">When privacy and convenience matter, disposable wins.</p>
+      <table class="compare">
+        <thead><tr><th>Feature</th><th>TempMail</th><th>Regular Email</th></tr></thead>
+        <tbody>
+          <tr><td>Signup required</td><td class="no">No</td><td class="yes">Yes</td></tr>
+          <tr><td>Personal data collected</td><td class="yes">None</td><td class="no">Lots</td></tr>
+          <tr><td>Spam risk to you</td><td class="yes">Zero</td><td class="no">High</td></tr>
+          <tr><td>Auto self-destructs</td><td class="yes">Yes</td><td class="no">No</td></tr>
+          <tr><td>Ready in seconds</td><td class="yes">Yes</td><td class="no">No</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq">
+    <div class="container">
+      <h2>Frequently asked questions</h2>
+      <p class="sub">Everything you need to know about disposable email.</p>
+
+      <details open><summary>What is a temporary email address?</summary><p>It's a free, disposable inbox you can use instead of your real email. It receives messages normally but automatically deletes itself after a short time, keeping your real address private.</p></details>
+      <details><summary>Do I need to register?</summary><p>No. An address is generated the instant you open the page. There's no signup, no password to remember, and no personal data collected.</p></details>
+      <details><summary>Can I receive verification codes (OTPs)?</summary><p>Yes. Real emails — including OTPs and activation links — arrive in your inbox in real time. We even auto-detect the code and give you a one-click copy button.</p></details>
+      <details><summary>How long does the address last?</summary><p>By default each address lives for 10 minutes, shown by the countdown timer. When it expires, the address and all its emails are permanently deleted and a fresh one is created.</p></details>
+      <details><summary>Can I send emails from it?</summary><p>No. This is a receive-only inbox designed for verification and sign-ups, not for sending mail.</p></details>
+      <details><summary>Is it really free and anonymous?</summary><p>Yes. It's completely free, requires no account, and collects no personal information.</p></details>
+      <details><summary>Can I keep the same address longer?</summary><p>A page refresh keeps your current address until the timer runs out. Avoid using disposable email for accounts you need long-term access to.</p></details>
+      <details><summary>Is my data safe?</summary><p>Emails are temporary and auto-deleted on expiry. Still, never use disposable email for sensitive or important accounts — treat all received content as untrusted.</p></details>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="disclaimer.html">Disclaimer</a>
+      </div>
+      <div class="muted">© <span id="year">2026</span> TempMail · A learning project. Use responsibly.</div>
+    </div>
+  </footer>
+
+  <!-- Message modal -->
+  <div class="modal" id="modal">
+    <div class="modal-box" style="position:relative">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <div class="modal-head">
+        <p class="subj" id="modalSubject">Subject</p>
+        <p class="from" id="modalFrom">From</p>
+      </div>
+      <div class="modal-body">
+        <iframe id="modalFrame" sandbox title="Email content"></iframe>
+      </div>
+      <div class="attachments" id="modalAttachments"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="assets/js/app.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
